@@ -1,0 +1,18 @@
+[workspace]
+resolver = "2"
+members = [
+    "exercises/01-enum-value-set",
+    "exercises/02-variant-data",
+    "exercises/03-different-data-shapes",
+    "exercises/04-message-modeling",
+    "exercises/05-enum-methods",
+    "exercises/06-option-null",
+    "exercises/07-option-safety",
+    "exercises/08-match-branching",
+    "exercises/09-pattern-binding",
+    "exercises/10-option-match",
+    "exercises/11-exhaustive-match",
+    "exercises/12-if-let",
+    "exercises/13-if-let-else",
+    "exercises/14-safety-design",
+]
