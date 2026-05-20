@@ -3,6 +3,10 @@
 version = 4
 
 [[package]]
+name = "ch06-book-examples"
+version = "0.1.0"
+
+[[package]]
 name = "exercise-01-enum-value-set"
 version = "0.1.0"
 
