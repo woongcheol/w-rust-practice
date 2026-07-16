@@ -1,7 +1,9 @@
 [workspace]
 resolver = "2"
 members = [
+    "examples/ch04-ownership-clone",
     "examples/ch06-book-examples",
+    "week10",
     "exercises/01-enum-value-set",
     "exercises/02-variant-data",
     "exercises/03-different-data-shapes",

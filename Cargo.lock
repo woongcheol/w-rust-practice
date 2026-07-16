@@ -3,6 +3,10 @@
 version = 4
 
 [[package]]
+name = "ch04-ownership-clone"
+version = "0.1.0"
+
+[[package]]
 name = "ch06-book-examples"
 version = "0.1.0"
 
@@ -60,4 +64,8 @@ version = "0.1.0"
 
 [[package]]
 name = "exercise-14-safety-design"
+version = "0.1.0"
+
+[[package]]
+name = "week10"
 version = "0.1.0"
